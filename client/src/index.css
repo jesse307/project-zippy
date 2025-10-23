@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #f5f8fa;  /* light gray like HubSpot */
+    --panel: #ffffff;
+    --card: #ffffff;
+    --text: #213343;
+    --muted: #7a91a5;
+    --brand: #00a4bd;  /* blue */
+    --accent: #ff7a59; /* orange */
+    --border: 1px solid #e0e6ed;
+    --shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  body {
+    background: linear-gradient(135deg, rgb(248 250 252) 0%, rgb(239 246 255 / 0.3) 50%, rgb(241 245 249) 100%);
+    min-height: 100vh;
+  }
+}
+
+.bg-card {
+  background-color: var(--card);
+  border: var(--border);
+  box-shadow: var(--shadow);
+}
